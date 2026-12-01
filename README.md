@@ -19,6 +19,10 @@
   <img src="https://img.shields.io/badge/license-MIT-blue" alt="MIT license">
 </p>
 
+<p align="center">
+  Part of <a href="https://github.com/andrealb022/skills"><b>andrealb022/skills</b></a>, a catalog of agent skills for everyday work and life.
+</p>
+
 ---
 
 ## English
@@ -61,9 +65,12 @@ of the same one. **Prism Brainstorm** gives the agent a facilitator's playbook:
 <summary><b>Claude Code: plugin (recommended)</b></summary>
 
 ```text
-/plugin marketplace add andrealb022/prism-brainstorm
+/plugin marketplace add andrealb022/skills
 /plugin install prism-brainstorm@andrealb022-skills
 ```
+
+The first command adds the [whole catalog](https://github.com/andrealb022/skills),
+so you can install the other skills from it later.
 
 Run it with `/prism-brainstorm:prism-brainstorm`, or simply ask to brainstorm and Claude
 will pick it up.
@@ -197,9 +204,12 @@ metodo di un facilitatore:
 <summary><b>Claude Code: plugin (consigliato)</b></summary>
 
 ```text
-/plugin marketplace add andrealb022/prism-brainstorm
+/plugin marketplace add andrealb022/skills
 /plugin install prism-brainstorm@andrealb022-skills
 ```
+
+Il primo comando aggiunge l'[intero catalogo](https://github.com/andrealb022/skills),
+così in seguito puoi installare da lì anche le altre skill.
 
 Si avvia con `/prism-brainstorm:prism-brainstorm`, oppure basta chiedere un brainstorming e
 Claude la usa da solo.
