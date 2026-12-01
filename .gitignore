@@ -1,0 +1,6 @@
+dist/
+*.zip
+evals/results/
+skills/prism-brainstorm/evals/results/
+*-workspace/
+.DS_Store

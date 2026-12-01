@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: converge-vague-italian
+expected_outcome: |
+  Responds in Italian, asks a single focused question about purpose or
+  audience, explains why the answer matters, offers to proceed with defaults,
+  and builds nothing yet.

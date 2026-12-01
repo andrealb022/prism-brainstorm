@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: diverge-app-names
+expected_outcome: |
+  Responds in English with a wide, varied list of name ideas grouped into
+  themes, a shortlist of three with reasons, and a closing menu of next steps.
+  Does not stall with a question before giving ideas.

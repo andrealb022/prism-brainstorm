@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: converge-detailed-no-build
+expected_outcome: |
+  Plays the request back briefly, notices relevant implications (e.g. auth for
+  invited users, email sending), asks at most one important question or moves
+  to 2-3 approaches with a recommendation, and does not write implementation
+  code before a brief is approved.

@@ -1,0 +1,12 @@
+{
+  "name": "andrealb022-skills",
+  "description": "Agent skills by andrealb022",
+  "owner": { "name": "andrealb022", "url": "https://github.com/andrealb022" },
+  "plugins": [
+    {
+      "name": "prism-brainstorm",
+      "source": "./",
+      "description": "Brainstorming facilitator: generate many ideas, or turn a vague idea into an approved brief before building."
+    }
+  ]
+}

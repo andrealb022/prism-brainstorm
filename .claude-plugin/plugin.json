@@ -1,0 +1,20 @@
+{
+  "name": "prism-brainstorm",
+  "version": "1.0.0",
+  "description": "Brainstorming facilitator: generate many ideas, or turn a vague idea into an approved brief before building.",
+  "author": {
+    "name": "andrealb022",
+    "url": "https://github.com/andrealb022"
+  },
+  "homepage": "https://github.com/andrealb022/prism-brainstorm",
+  "repository": "https://github.com/andrealb022/prism-brainstorm",
+  "license": "MIT",
+  "keywords": [
+    "brainstorming",
+    "ideation",
+    "planning",
+    "requirements",
+    "claude-skill",
+    "agent-skills"
+  ]
+}
