@@ -108,6 +108,14 @@ npx skills add andrealb022/prism-brainstorm -g     # all projects
 ```
 </details>
 
+<details>
+<summary><b>Agensi: one-click install</b></summary>
+
+Prism Brainstorm is also on [Agensi](https://agensi.io), the skill marketplace for
+Claude Code, Codex, Cursor and other agents. Install it from there and new
+versions reach your agent automatically.
+</details>
+
 ### Usage
 
 Just talk normally. For example:
@@ -248,6 +256,14 @@ Con la [skills CLI](https://github.com/vercel-labs/skills) open source:
 npx skills add andrealb022/prism-brainstorm        # progetto corrente
 npx skills add andrealb022/prism-brainstorm -g     # tutti i progetti
 ```
+</details>
+
+<details>
+<summary><b>Agensi: installazione in un clic</b></summary>
+
+Prism Brainstorm è anche su [Agensi](https://agensi.io), il marketplace di skill per
+Claude Code, Codex, Cursor e altri agenti. Installala da lì e le nuove
+versioni arrivano all'agente in automatico.
 </details>
 
 ### Come si usa
